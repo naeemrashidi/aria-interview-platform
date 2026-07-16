@@ -41,9 +41,9 @@ A small set of representative files, included to illustrate coding style and str
 
 ## Screenshots
 
-| Marketing Site | Account Dashboard | Desktop App |
+| Architecture | Account Dashboard | Desktop App |
 |---|---|---|
-| ![Landing page](screenshots/web-landing.png) | ![Dashboard](screenshots/web-dashboard.png) | ![Desktop profile](screenshots/desktop-profile.png) |
+| ![Architecture](screenshots/architecture.svg) | ![Dashboard](screenshots/web-dashboard.png) | ![Desktop profile](screenshots/desktop-profile.png) |
 
 ## About This Repository
 
